@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="CHUCREAM Personal Portfolio - Information Technology Student">
+
+    <title>CHUCREAM | Creative Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <canvas id="dreamCanvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            CHU<span>CREAM.</span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#achievement">Achievement</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="เปิดเมนู"
+            aria-expanded="false"
+            aria-controls="navMenu"
+            type="button">
+            ☰
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+
+                <p class="small-title">
+                    WELCOME TO MY CREATIVE WORLD
+                </p>
+
+                <h1>
+                    Hello, I'm<br>
+                    <span>Chucream</span>
+                </h1>
+
+                <p class="hero-description">
+                    Information Technology Student
+                    <br>
+                    Creative Mind • Dream Big • Keep Learning
+                </p>
+
+                <a href="#about" class="main-btn">
+                    Explore My World <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-decoration" aria-hidden="true">
+                <div class="moon"></div>
+
+                <span class="star star-one">✦</span>
+                <span class="star star-two">✧</span>
+                <span class="star star-three">✦</span>
+                <span class="star star-four">✧</span>
+            </div>
+
+            <div class="scroll-text">
+                SCROLL TO DISCOVER ↓
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+
+            <div class="section-heading reveal">
+                <p>GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-container reveal">
+
+                <div class="profile-frame">
+                    <img
+                        src="images/อ้วนชู.jpg"
+                        alt="Chucream Profile"
+                        onerror="this.hidden=true; this.parentElement.classList.add('no-image');">
+
+                    <span class="profile-fallback">C</span>
+                </div>
+
+                <div class="about-text">
+
+                    <p class="gold-text">HELLO EVERYONE!</p>
+
+                    <h3>สวัสดี ฉันชื่อชูครีม chucream</h3>
+
+                    <p>
+                        ฉันชื่อ นภัสกร มะโนธรรม
+                        กำลังศึกษาอยู่ระดับประกาศนียบัตรวิชาชีพ
+                        สาขาเทคโนโลยีสารสนเทศประวัติส่วนตัวคือ เกิดที่ลำปาง ทะเบียนบ้านอยู่ลำพูน เรียนที่จังหวัดเชียงใหม่ ปัจจุบันพ่อเสีย แม่แต่งงานใหม่อยู่ลำพูน แต่ก็กลับไปที่บ้านลำปางบ้างบางครั้ง
+                    </p>
+
+                    <p>
+                        ฉันเป็นคนที่สามารถทำอะไรที่เหนือความคาดหมาย สามารถให้คำปรึกษาเกี่ยวกับเรื่องความรักได้ดี
+                    </p>
+
+                    <div class="about-info">
+
+                        <p>
+                            <strong>Name</strong>
+                            <span>นภัสกร มะโนธรรม</span>
+                        </p>
+
+                        <p>
+                            <strong>Nickname</strong>
+                            <span>Chucream</span>
+                        </p>
+
+                        <p>
+                            <strong>Major</strong>
+                            <span>Information Technology</span>
+                        </p>
+
+                        <p>
+                            <strong>Location</strong>
+                            <span>Chiang Mai, Thailand</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section class="section education" id="education">
+
+            <div class="section-heading reveal">
+                <p>MY LEARNING JOURNEY</p>
+                <h2>Edu<span>cation</span></h2>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-card reveal">
+
+                    <span class="timeline-year">
+                        PREVIOUS SCHOOL
+                    </span>
+
+                    <h3>โรงเรียนชุมชนบ้านฟ่อนวิทยา</h3>
+
+                    <p>ระดับมัธยมศึกษา</p>
+
+                </article>
+
+                <article class="timeline-card reveal">
+
+                    <span class="timeline-year">
+                        2026 - PRESENT
+                    </span>
+
+                    <h3>วิทยาลัยเทคโนโลยีพายัพและบริหารธุรกิจ</h3>
+
+                    <p>ประกาศนียบัตรวิชาชีพ (ปวช.1)</p>
+
+                    <p>สาขาเทคโนโลยีสารสนเทศ</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="section skills" id="skills">
+
+            <div class="section-heading reveal">
+                <p>WHAT I CAN DO</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
+
+            <div class="skill-grid">
+
+                <article class="skill-card reveal">
+                    <span>01</span>
+                    <h3>Creativity</h3>
+                    <p>ความคิดสร้างสรรค์และการออกแบบ</p>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span>02</span>
+                    <h3>Technology</h3>
+                    <p>การใช้เทคโนโลยีและคอมพิวเตอร์</p>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span>03</span>
+                    <h3>Problem Solving</h3>
+                    <p>การคิดวิเคราะห์และแก้ไขปัญหา</p>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span>04</span>
+                    <h3>Communication</h3>
+                    <p>การสื่อสารและทำงานร่วมกับผู้อื่น</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACHIEVEMENT -->
+        <section class="section achievement" id="achievement">
+
+            <div class="section-heading reveal">
+                <p>MY PROUD MOMENTS</p>
+                <h2>Achieve<span>ment</span></h2>
+            </div>
+
+            <article class="achievement-card reveal">
+
+                <div class="achievement-number">
+                    02
+                </div>
+
+                <div class="achievement-info">
+
+                    <p class="gold-text">
+                        SINGING COMPETITION
+                    </p>
+
+                    <h3>รางวัลรองชนะเลิศอันดับ 1</h3>
+
+                    <p>
+                        การแข่งขันร้องเพลง
+                        จากผู้เข้าแข่งขันทั้งหมด 8 คน
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+
+            <div class="section-heading reveal">
+                <p>LET'S CONNECT</p>
+                <h2>Contact <span>Me</span></h2>
+            </div>
+
+            <div class="contact-content reveal">
+
+                <p class="gold-text">
+                    THANK YOU FOR VISITING
+                </p>
+
+                <h3>Let's create something amazing.</h3>
+
+                <p>
+                    ขอบคุณที่เข้ามาเยี่ยมชม Portfolio ของฉัน
+                </p>
+
+                <div class="social-links">
+
+                    <a
+                        href="https://www.instagram.com/guita.r2553/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Instagram 01 ↗
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/-Guai_jjeng-56/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Instagram 02 ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 CHUCREAM PORTFOLIO
+            <span>✦</span>
+            DESIGNED WITH CREATIVITY
+        </p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+
+</body>
+</html>
